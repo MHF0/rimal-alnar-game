@@ -28,6 +28,7 @@ A free real-time strategy game for Windows
 - **القصة:** ست مهمات، وتحدي من تسع قادة، وبيشتغلوا بدون إنترنت.
 - **ثمن خرائط:** نهار وليل ومطر وثلج، وكل مبنى بيتفتت لقطع.
 - **مع صاحبك:** غرفة برقم، أو على نفس الواي فاي.
+- **رتب 3D:** بتلفّها باللعبة، وبتقدر [تطبعها](https://github.com/MHF0/rimal-alnar-game/releases/latest/download/rimal_ranks_3d_print.zip).
 
 ### كيف تنزّلها
 1. نزّل `RimalAlNar-Setup.exe` وشغّله.
@@ -47,6 +48,7 @@ Build your base, raise an army, and strike.
 - **Story:** six missions and a ladder of nine commanders, all playable offline.
 - **Eight battlefields:** day, night, rain and snow, and every building breaks into pieces.
 - **With a friend:** a room number online, or the same Wi-Fi.
+- **3D ranks:** turn them in the game, or [print them](https://github.com/MHF0/rimal-alnar-game/releases/latest/download/rimal_ranks_3d_print.zip).
 
 ### Install
 1. Download `RimalAlNar-Setup.exe` and run it.
@@ -59,6 +61,6 @@ Build your base, raise an army, and strike.
 
 <div align="center">
 
-محمد هشام فرحان · Mohammed Hisham Farhan
+محمد هشام فرحان · Mohammed Hisham Farhan<br><a href="CREDITS.md">Credits</a>
 
 </div>
